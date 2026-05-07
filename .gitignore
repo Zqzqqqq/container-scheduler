@@ -1,0 +1,53 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Local editor/project state
+.idea/
+.cursor/
+.vscode/
+
+# Local planning notes from agent sessions
+task_plan.md
+findings.md
+progress.md
+
+# Large or generated research artifacts
+models/
+results/
+papers/
+paper_main_link.tex
+tmp*/
+
+# Raw datasets are too large for git. Keep only the small files needed for
+# smoke tests and local examples.
+data/*
+!data/edge_servers_cbd.csv
+!data/users.csv
+!data/processed/
+data/processed/*
+!data/processed/*.csv
+!data/processed/*.json
+!data/processed/*.md
+!data/processed/*.py
+data/processed/*.png
+data/processed/__pycache__/
+
+# Model/checkpoint artifacts
+*.ckpt
+*.h5
+*.joblib
+*.onnx
+*.pkl
+*.pt
+*.pth
+*.safetensors

@@ -1,0 +1,14 @@
+category,image,layer_index,layer_size_mb,layer_size_bytes
+nodejs,node:16-alpine,0,3.24,3401613
+nodejs,node:16-alpine,1,34.93,36629441
+nodejs,node:16-alpine,2,2.23,2339055
+nodejs,node:16-alpine,3,0.0,452
+golang,golang:1.20-alpine,0,3.25,3408729
+golang,golang:1.20-alpine,1,0.27,284201
+golang,golang:1.20-alpine,2,96.47,101156207
+golang,golang:1.20-alpine,3,0.0,175
+golang,golang:1.20-alpine,4,0.0,32
+golang,golang:1.19-alpine,0,3.24,3401613
+golang,golang:1.19-alpine,1,0.27,284693
+golang,golang:1.19-alpine,2,116.81,122479508
+golang,golang:1.19-alpine,3,0.0,155

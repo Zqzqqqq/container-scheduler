@@ -1,0 +1,73 @@
+{
+  "java_web": [
+    "L_BASE_OS",
+    "L_RT_JAVA",
+    "L_FW_SPRING",
+    "L_LIB_WEB",
+    "L_LIB_COMMON",
+    "L_APP_{service_id}"
+  ],
+  "java_backend": [
+    "L_BASE_OS",
+    "L_RT_JAVA",
+    "L_FW_SPRING",
+    "L_LIB_DB",
+    "L_LIB_COMMON",
+    "L_APP_{service_id}"
+  ],
+  "java_gateway": [
+    "L_BASE_OS",
+    "L_RT_JAVA",
+    "L_FW_SPRING",
+    "L_GATEWAY_ZUUL",
+    "L_LIB_COMMON",
+    "L_APP_{service_id}"
+  ],
+  "python_compute": [
+    "L_BASE_OS",
+    "L_RT_PYTHON",
+    "L_LIB_WEB",
+    "L_LIB_COMMON",
+    "L_APP_{service_id}"
+  ],
+  "python_ml": [
+    "L_BASE_OS",
+    "L_RT_PYTHON",
+    "L_FW_FLASK",
+    "L_LIB_COMMON",
+    "L_APP_{service_id}"
+  ],
+  "nodejs_frontend": [
+    "L_BASE_OS",
+    "L_RT_NODEJS",
+    "L_LIB_WEB",
+    "L_LIB_COMMON",
+    "L_APP_{service_id}"
+  ],
+  "database": [
+    "L_BASE_OS",
+    "L_RT_JAVA",
+    "L_DB_MYSQL",
+    "L_LIB_DB",
+    "L_APP_{service_id}"
+  ],
+  "cache": [
+    "L_BASE_OS",
+    "L_CACHE_REDIS",
+    "L_LIB_COMMON",
+    "L_APP_{service_id}"
+  ],
+  "message_queue": [
+    "L_BASE_OS",
+    "L_RT_JAVA",
+    "L_MQ_RABBITMQ",
+    "L_LIB_COMMON",
+    "L_APP_{service_id}"
+  ],
+  "golang_service": [
+    "L_BASE_OS",
+    "L_RT_GOLANG",
+    "L_LIB_WEB",
+    "L_APP_{service_id}"
+  ]
+}

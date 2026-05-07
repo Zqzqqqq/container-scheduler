@@ -1,0 +1,3 @@
+category,image_count,avg_layer_count,min_layer_count,max_layer_count,avg_total_size,min_total_size,max_total_size,avg_layer_size
+nodejs,1,4.0,4,4,40.4,40.4,40.4,10.1
+golang,2,4.5,4,5,110.2,100.0,120.3,24.48

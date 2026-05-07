@@ -1,0 +1,109 @@
+{
+  "shared_base_layers": {
+    "L_BASE_OS": {
+      "description": "Base OS layer (Alpine/Debian slim)",
+      "size_mb": 5.5,
+      "shared_by": [
+        "all"
+      ],
+      "based_on": "alpine/slim 平均值"
+    },
+    "L_RT_JAVA": {
+      "description": "Java Runtime (JRE 11/17)",
+      "size_mb": 50.0,
+      "shared_by": [
+        "java",
+        "database",
+        "message_queue"
+      ],
+      "based_on": "openjdk/temurin 平均值"
+    },
+    "L_RT_PYTHON": {
+      "description": "Python Runtime (3.9-3.11)",
+      "size_mb": 45.0,
+      "shared_by": [
+        "python"
+      ],
+      "based_on": "python slim 平均值"
+    },
+    "L_RT_NODEJS": {
+      "description": "Node.js Runtime (16-20)",
+      "size_mb": 40.0,
+      "shared_by": [
+        "nodejs"
+      ],
+      "based_on": "node alpine 平均值"
+    },
+    "L_RT_GOLANG": {
+      "description": "Go Runtime (1.19-1.20)",
+      "size_mb": 35.0,
+      "shared_by": [
+        "golang"
+      ],
+      "based_on": "golang alpine 平均值"
+    }
+  },
+  "middleware_layers": {
+    "L_LIB_WEB": {
+      "description": "Web frameworks (Spring Boot/Flask/Express)",
+      "size_mb": 30.0,
+      "shared_by": [
+        "java",
+        "python",
+        "nodejs"
+      ],
+      "based_on": "典型 web 框架层"
+    },
+    "L_LIB_DB": {
+      "description": "Database drivers",
+      "size_mb": 15.0,
+      "shared_by": [
+        "java",
+        "python",
+        "nodejs"
+      ],
+      "based_on": "数据库驱动层"
+    },
+    "L_CACHE_REDIS": {
+      "description": "Redis cache",
+      "size_mb": 12.0,
+      "shared_by": [
+        "database",
+        "message_queue"
+      ],
+      "based_on": "redis alpine"
+    },
+    "L_DB_MYSQL": {
+      "description": "MySQL database",
+      "size_mb": 80.0,
+      "shared_by": [
+        "database"
+      ],
+      "based_on": "mysql 8.0"
+    },
+    "L_MQ_RABBITMQ": {
+      "description": "RabbitMQ message queue",
+      "size_mb": 25.0,
+      "shared_by": [
+        "message_queue"
+      ],
+      "based_on": "rabbitmq alpine"
+    },
+    "L_GATEWAY_NGINX": {
+      "description": "Nginx gateway",
+      "size_mb": 10.0,
+      "shared_by": [
+        "gateway"
+      ],
+      "based_on": "nginx alpine"
+    }
+  },
+  "application_layers": {
+    "L_APP_{service_id}": {
+      "description": "Application-specific code",
+      "size_mb": 20.0,
+      "unique_per_service": true,
+      "based_on": "典型应用层大小"
+    }
+  }
+}

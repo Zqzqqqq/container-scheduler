@@ -1,0 +1,25 @@
+{
+  "source": "Alibaba Cluster Trace Microservices v2022",
+  "callgraph_dirs": [
+    "data\\CallGraph\\CallGraph_0",
+    "data\\CallGraph\\CallGraph_1",
+    "data\\CallGraph\\CallGraph_10",
+    "data\\CallGraph\\CallGraph_11",
+    "data\\CallGraph\\CallGraph_12",
+    "data\\CallGraph\\CallGraph_2",
+    "data\\CallGraph\\CallGraph_3",
+    "data\\CallGraph\\CallGraph_4",
+    "data\\CallGraph\\CallGraph_5",
+    "data\\CallGraph\\CallGraph_6",
+    "data\\CallGraph\\CallGraph_7",
+    "data\\CallGraph\\CallGraph_8",
+    "data\\CallGraph\\CallGraph_9"
+  ],
+  "msmetrics_dirs": [
+    "data\\MSMetrics\\MSMetricsUpdate_0",
+    "data\\MSMetrics\\MSMetricsUpdate_1"
+  ],
+  "total_services": 30,
+  "total_edges": 68,
+  "total_job_types": 4
+}
